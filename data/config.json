@@ -1,1 +1,27 @@
-{"announcement":{"enabled":false,"message":"Welcome to ZORAVEX!","title":"ZORAVEX"},"contact":{"channel":"","email":"","telegram":""},"featured":{"heroName":"Chou","img":"","skinName":"Iori Yagami (KOF)"},"maintenance":{"enabled":false,"message":"ခဏပြင်နေပါတယ်၊ နောက်မှပြန်ဝင်ပါ"},"update":{"downloadUrl":"","enabled":false,"latestVersion":"1.3.2","message":"Version အသစ်ရှိပါတယ်"}}
+{
+ "announcement": {
+  "enabled": false,
+  "message": "Welcome to ZORAVEX!",
+  "title": "ZORAVEX"
+ },
+ "contact": {
+  "channel": "",
+  "email": "",
+  "telegram": ""
+ },
+ "featured": {
+  "heroName": "Chou",
+  "img": "",
+  "skinName": "Iori Yagami (KOF)"
+ },
+ "maintenance": {
+  "enabled": false,
+  "message": "ခဏပြင်နေပါတယ်၊ နောက်မှပြန်ဝင်ပါ"
+ },
+ "update": {
+  "downloadUrl": "",
+  "enabled": false,
+  "latestVersion": "1.4.3",
+  "message": "Version အသစ်ရှိပါတယ်"
+ }
+}
