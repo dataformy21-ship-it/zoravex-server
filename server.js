@@ -78,11 +78,15 @@ async function githubSync(key) {
 function sign(v) { return crypto.createHmac('sha256', SESSION_SECRET).update(v).digest('hex'); }
 function makeToken() { const exp = Date.now() + 7 * 24 * 3600 * 1000; const p = `admin.${exp}`; return `${p}.${sign(p)}`; }
 function validToken(t) {
-  if (!t) return false;
-  const parts = t.split('.'); if (parts.length !== 3) return false;
-  const p = `${parts[0]}.${parts[1]}`;
-  if (Number(parts[1]) < Date.now()) return false;
-  return crypto.timingSafeEqual(Buffer.from(sign(p)), Buffer.from(parts[2].padEnd(sign(p).length, '0').slice(0, sign(p).length))) && sign(p) === parts[2];
+  try {
+    if (!t || typeof t !== 'string') return false;
+    const parts = t.split('.'); if (parts.length !== 3 || parts[0] !== 'admin') return false;
+    const p = `${parts[0]}.${parts[1]}`;
+    if (!Number.isFinite(Number(parts[1])) || Number(parts[1]) < Date.now()) return false;
+    const expected = Buffer.from(sign(p));
+    const given = Buffer.from(parts[2]);
+    return given.length === expected.length && crypto.timingSafeEqual(expected, given);
+  } catch (e) { return false; }
 }
 function parseCookies(req) { const o = {}; (req.headers.cookie || '').split(';').forEach(c => { const [k, ...v] = c.trim().split('='); if (k) o[k] = decodeURIComponent(v.join('=')); }); return o; }
 function requireAdmin(req, res, next) { const bearer=(req.headers.authorization||'').replace(/^Bearer\s+/i,''); if (!validToken(parseCookies(req).zx_admin) && !validToken(bearer)) return res.status(401).json({ error: 'unauthorized' }); next(); }
