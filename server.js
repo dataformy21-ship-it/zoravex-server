@@ -15,17 +15,25 @@ app.use(express.json({ limit: '10mb' }));
 app.use((req, res, next) => { res.set('Access-Control-Allow-Origin', '*'); res.set('Access-Control-Allow-Headers', 'Content-Type, Authorization'); res.set('Access-Control-Allow-Methods', 'GET,POST,PUT,DELETE,OPTIONS'); if (req.method === 'OPTIONS') return res.sendStatus(204); next(); });
 
 // ---------- data store ----------
-const FILES = { heroes: 'heroes.json', custom: 'custom.json', categories: 'categories.json', config: 'config.json' };
+const FILES = { heroes: 'heroes.json', custom: 'custom.json', categories: 'categories.json', config: 'config.json', analytics: 'analytics.json' };
+const DEFAULTS = { heroes: [], custom: [], categories: {}, config: {}, analytics: { users: {}, downloads: [], totalDownloads: 0 } };
 const store = {};
 function loadAll() {
   for (const [k, f] of Object.entries(FILES)) {
     try { store[k] = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8')); }
-    catch (e) { console.error('load', f, e.message); store[k] = k === 'config' ? {} : (k === 'categories' ? {} : []); }
+    catch (e) { console.error('load', f, e.message); store[k] = JSON.parse(JSON.stringify(DEFAULTS[k])); }
   }
+  // normalize analytics shape (older/missing file)
+  const a = store.analytics || {};
+  store.analytics = {
+    users: (a.users && typeof a.users === 'object' && !Array.isArray(a.users)) ? a.users : {},
+    downloads: Array.isArray(a.downloads) ? a.downloads : [],
+    totalDownloads: Number(a.totalDownloads) || (Array.isArray(a.downloads) ? a.downloads.length : 0),
+  };
 }
 loadAll();
 
-let syncTimer = null;
+const syncTimers = {};
 // GitHub sync credentials configured from Admin App (stored server-side only, never returned)
 const GH_FILE = path.join(DATA_DIR, 'github-sync.json');
 let ghConfig = {};
@@ -43,8 +51,11 @@ function save(key) {
 // so edits survive Render free-tier restarts. GITHUB_PATH_PREFIX default "data".
 function scheduleGithubSync(key) {
   if (!ghToken() || !ghRepo()) return;
-  clearTimeout(syncTimer);
-  syncTimer = setTimeout(() => githubSync(key).catch(e => console.error('[github-sync]', e.message)), 3000);
+  clearTimeout(syncTimers[key]);
+  // Analytics changes on every ping — sync it at most every 5 min to avoid
+  // flooding the repo with commits. Admin edits sync after 3s.
+  const delay = key === 'analytics' ? 5 * 60 * 1000 : 3000;
+  syncTimers[key] = setTimeout(() => githubSync(key).catch(e => console.error('[github-sync]', e.message)), delay);
 }
 async function githubSync(key) {
   const repo = ghRepo(), token = ghToken();
@@ -100,6 +111,62 @@ app.get('/api/upgrade', (req, res) => res.json({ type: 'upgrade', total: (store.
 app.get('/api/custom', (req, res) => res.json({ total: store.custom.length, categories: store.custom }));
 app.get('/api/config', (req, res) => res.json(store.config));
 
+// ---------- analytics (anonymous user counts) ----------
+// "Today" is counted in Myanmar time (Asia/Yangon), the owner's timezone.
+function yangonDay(ts) {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Yangon', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ts));
+}
+function cleanDeviceId(v) {
+  const id = String(v || '').trim();
+  return /^[A-Za-z0-9_-]{8,128}$/.test(id) ? id : null;
+}
+function analyticsStats() {
+  const now = Date.now();
+  const today = yangonDay(now);
+  const users = Object.values(store.analytics.users);
+  return {
+    totalUsers: users.length,
+    todayActive: users.filter(u => u.lastSeen && yangonDay(u.lastSeen) === today).length,
+    onlineUsers: users.filter(u => u.lastSeen && now - u.lastSeen <= 5 * 60 * 1000).length,
+    totalDownloads: store.analytics.totalDownloads,
+    todayDownloads: store.analytics.downloads.filter(d => d.at && yangonDay(d.at) === today).length,
+  };
+}
+// App sends this on launch and every 3 minutes while open.
+app.post('/api/ping', (req, res) => {
+  const deviceId = cleanDeviceId((req.body || {}).deviceId);
+  if (!deviceId) return res.status(400).json({ error: 'deviceId required' });
+  const now = Date.now();
+  const prev = store.analytics.users[deviceId] || {};
+  store.analytics.users[deviceId] = {
+    firstSeen: prev.firstSeen || now,
+    lastSeen: now,
+    appVersion: String((req.body || {}).appVersion || prev.appVersion || '').slice(0, 32),
+  };
+  save('analytics');
+  res.json({ ok: true });
+});
+// App sends this when the user taps GET SKIN.
+app.post('/api/download-track', (req, res) => {
+  const b = req.body || {};
+  const deviceId = cleanDeviceId(b.deviceId);
+  const now = Date.now();
+  if (deviceId) {
+    const prev = store.analytics.users[deviceId] || {};
+    store.analytics.users[deviceId] = { firstSeen: prev.firstSeen || now, lastSeen: now, appVersion: prev.appVersion || '' };
+  }
+  store.analytics.downloads.push({
+    skinId: String(b.skinId ?? '').slice(0, 128),
+    name: String(b.name || '').slice(0, 128),
+    at: now,
+  });
+  // Keep the recent-download log bounded; totalDownloads keeps the full count.
+  if (store.analytics.downloads.length > 10000) store.analytics.downloads = store.analytics.downloads.slice(-10000);
+  store.analytics.totalDownloads += 1;
+  save('analytics');
+  res.json({ ok: true });
+});
+
 // ---------- admin auth ----------
 app.post('/admin/login', (req, res) => {
   if ((req.body || {}).password !== ADMIN_PASSWORD) return res.status(401).json({ error: 'wrong password' });
@@ -117,6 +184,7 @@ app.get('/admin/api/stats', requireAdmin, (req, res) => res.json({
   customCategories: store.custom.length,
   customSkins: store.custom.reduce((a, c) => a + (c.skins || []).length, 0),
   categories: Object.fromEntries(Object.entries(store.categories).map(([k, v]) => [k, v.length])),
+  ...analyticsStats(),
 }));
 app.get('/admin/api/data/:key', requireAdmin, (req, res) => {
   if (!FILES[req.params.key]) return res.status(404).json({ error: 'unknown' });
@@ -205,7 +273,7 @@ app.post('/api/admin/github-sync', requireAdmin, ghSave);
 // backup export / import
 app.get('/admin/api/export', requireAdmin, (req, res) => {
   res.set('Content-Disposition', 'attachment; filename="zoravex-backup.json"');
-  res.json({ exportedAt: new Date().toISOString(), heroes: store.heroes, custom: store.custom, categories: store.categories, config: store.config });
+  res.json({ exportedAt: new Date().toISOString(), heroes: store.heroes, custom: store.custom, categories: store.categories, config: store.config, analytics: store.analytics });
 });
 app.post('/admin/api/import', requireAdmin, (req, res) => {
   const b = req.body || {};
