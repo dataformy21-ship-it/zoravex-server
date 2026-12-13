@@ -1,5 +1,18 @@
 [
  {
+  "name": "Khufra တောနတ်သား",
+  "banner": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/khufra/khufra-taw-nat-thar.jpg",
+  "skins": [
+   {
+    "name": "Khufra X တောနတ်သား",
+    "img": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/khufra/khufra-taw-nat-thar.jpg",
+    "zips": [
+     "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/khufra/KHUFRA-TAW-NAT-THAR.zip"
+    ]
+   }
+  ]
+ },
+ {
   "name": "Skin Anime Naruto",
   "banner": "https://github.com/raflinkk/Aplikasi/raw/main/banner%20Naruto%20skins.jpg",
   "skins": [
