@@ -6,13 +6,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/GUINEVERE/Hero801-portrait.png",
   "skins": [
    {
-    "id": 1285,
-    "name": "[b]Backup G..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/GUINEVERE/Hero801-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/FIGHTER/GUINEVERE/BACKUP%20GUINEVERE.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 52,
     "name": "Fleur de bl..",
     "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Basic%20skin%20Guinevere.jpg",
@@ -105,13 +98,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/LEOMORD/backup%20leomord.png",
   "skins": [
    {
-    "id": 1174,
-    "name": "[b]BACKUP L..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/LEOMORD/backup%20leomord.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/LEOMORD/BACKUP%20LEOMORD.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 61,
     "name": "Hell knight",
     "img": "https://github.com/NewMoba2023/GBfighter/raw/main/Basic%20skin%20leomord.png",
@@ -182,13 +168,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ROGER/Hero391-portrait.png",
   "skins": [
-   {
-    "id": 1269,
-    "name": "[b]Backup R..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ROGER/Hero391-portrait.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ROGER/BACKUP%20ROGER.zip",
-    "miniPatch": 0
-   },
    {
     "id": 67,
     "name": "Dr.beast",
@@ -261,13 +240,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/BADANG/Hero771-portrait.png",
   "skins": [
    {
-    "id": 1277,
-    "name": "[b]Backup B..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/BADANG/Hero771-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/FIGHTER/BADANG/BACKUP%20BADANG.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 74,
     "name": "Ironfists",
     "img": "https://github.com/Nbs2023/NewFighter/raw/main/badang%20basic.jpeg",
@@ -331,13 +303,6 @@
   "category": "Fighter",
   "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Freya%20elite.jpg",
   "skins": [
-   {
-    "id": 1455,
-    "name": "[b]Backup F..",
-    "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Freya%20elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-FREYA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 80,
     "name": "Gladiator",
@@ -423,13 +388,6 @@
   "category": "Assassin",
   "img": "https://github.com/NewMoba2023/GBass/raw/main/Basic%20skin%20gusion.png",
   "skins": [
-   {
-    "id": 1435,
-    "name": "[b]Backup G..",
-    "img": "https://github.com/NewMoba2023/GBass/raw/main/Basic%20skin%20gusion.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-GUSION.zip",
-    "miniPatch": 0
-   },
    {
     "id": 88,
     "name": "Moonlight s..",
@@ -530,13 +488,6 @@
   "img": "https://github.com/NewMoba2023/GBass/raw/main/Lancelot%20christmas.png",
   "skins": [
    {
-    "id": 1441,
-    "name": "[b]Backup L..",
-    "img": "https://github.com/NewMoba2023/GBass/raw/main/Lancelot%20christmas.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-LANCELOT.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 99,
     "name": "Christmas c..",
     "img": "https://github.com/NewMoba2023/GBass/raw/main/Lancelot%20christmas.png",
@@ -621,13 +572,6 @@
   "category": "Assassin",
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/ASSASSIN/FANNY/Hero171-portrait.png",
   "skins": [
-   {
-    "id": 1295,
-    "name": "[b]Backup F..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/ASSASSIN/FANNY/Hero171-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/ASSASSIN/FANNY/BACKUP%20FANNY.zip",
-    "miniPatch": 0
-   },
    {
     "id": 107,
     "name": "Campus yout..",
@@ -721,13 +665,6 @@
   "img": "https://github.com/MametGaming/GB_ASS/raw/main/benedeta%20basic%20skin.jpg",
   "skins": [
    {
-    "id": 1431,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/MametGaming/GB_ASS/raw/main/benedeta%20basic%20skin.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-BENEDETA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 125,
     "name": "Honor blade",
     "img": "https://github.com/MametGaming/GB_ASS/raw/main/benedeta%20basic%20skin.jpg",
@@ -791,13 +728,6 @@
   "category": "Assassin",
   "img": "https://github.com/MametGaming/GB_ASS/raw/main/Haya%20elite.jpg",
   "skins": [
-   {
-    "id": 1439,
-    "name": "[b]Backup H..",
-    "img": "https://github.com/MametGaming/GB_ASS/raw/main/Haya%20elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-HAYABUSA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 131,
     "name": "Future enfo..",
@@ -877,13 +807,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/KARINA/8%20Karina%20(1).png",
   "skins": [
    {
-    "id": 1129,
-    "name": "[b]Backup K..",
-    "img": "https://github.com/raflinkk/SC/raw/main/KARINA/8%20Karina%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/KARINA/BACKUP%20KARINA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 139,
     "name": "Spider lily",
     "img": "https://github.com/MametGaming/GB_ASS/raw/main/Karina%20elite%F0%9F%94%B8spider%20lily.jpg",
@@ -933,13 +856,6 @@
   "category": "Assassin",
   "img": "https://github.com/MametGaming/GB_ASS/raw/main/saber%F0%9F%94%B8golden%20flash.jpg",
   "skins": [
-   {
-    "id": 1448,
-    "name": "[b]Backup S..",
-    "img": "https://github.com/MametGaming/GB_ASS/raw/main/saber%F0%9F%94%B8golden%20flash.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-SABER.zip",
-    "miniPatch": 0
-   },
    {
     "id": 145,
     "name": "Golden flas..",
@@ -1019,13 +935,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/NATALIA/Hero241-portrait.png",
   "skins": [
    {
-    "id": 1273,
-    "name": "[b]Backup N..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/NATALIA/Hero241-portrait.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/NATALIA/BACKUP%20NATALIA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 153,
     "name": "Deadly mamb..",
     "img": "https://github.com/MametGaming/GB_ASS/raw/main/Nata%20elite.jpg",
@@ -1083,13 +992,6 @@
   "img": "https://github.com/MametGaming/GB_ASS/raw/main/Backup%20helcurt.jpg",
   "skins": [
    {
-    "id": 840,
-    "name": "[b]Backup H..",
-    "img": "https://github.com/MametGaming/GB_ASS/raw/main/Backup%20helcurt.jpg",
-    "downloadLink": "https://github.com/Hiro161123/Assassin/raw/main/BACKUP%20HELCURT.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 161,
     "name": "Ice scythe",
     "img": "https://github.com/MametGaming/GB_ASS/raw/main/Helcurt%20elite.jpg",
@@ -1140,13 +1042,6 @@
   "img": "https://i.imgur.com/7PxHa9K.jpg",
   "skins": [
    {
-    "id": 849,
-    "name": "[b]Backup A..",
-    "img": "https://i.imgur.com/7PxHa9K.jpg",
-    "downloadLink": "https://github.com/Hiro161123/Apps/raw/main/BACKUP%20AAMON.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 165,
     "name": "Night's edg..",
     "img": "https://i.imgur.com/PlawaAY.jpg",
@@ -1189,13 +1084,6 @@
   "category": "Assassin",
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/ASSASSIN/JOY/Hero1181-portrait.png",
   "skins": [
-   {
-    "id": 1301,
-    "name": "[b]Backup J..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/ASSASSIN/JOY/Hero1181-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/ASSASSIN/JOY/BACKUP%20JOY.zip",
-    "miniPatch": 0
-   },
    {
     "id": 168,
     "name": "Feline rang..",
@@ -1275,13 +1163,6 @@
   "category": "Tank",
   "img": "https://github.com/MametGaming/GB_TANK/raw/main/Backup%20uranus.jpg",
   "skins": [
-   {
-    "id": 865,
-    "name": "[b]Backup U..",
-    "img": "https://github.com/MametGaming/GB_TANK/raw/main/Backup%20uranus.jpg",
-    "downloadLink": "https://github.com/SourceBMT95/NEWTANK/raw/main/BACKUP%20URANUS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 172,
     "name": "Mech protec..",
@@ -1390,13 +1271,6 @@
   "img": "https://github.com/MametGaming/GB_TANK/raw/main/Backup%20hilda.jpg",
   "skins": [
    {
-    "id": 864,
-    "name": "[b]Backup H..",
-    "img": "https://github.com/MametGaming/GB_TANK/raw/main/Backup%20hilda.jpg",
-    "downloadLink": "https://github.com/SourceBMT95/NEWTANK/raw/main/BACKUP%20HILDA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 182,
     "name": "Sacred guar..",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/Hilda%20elite.jpg",
@@ -1439,13 +1313,6 @@
   "category": "Tank",
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/TANK/MINOTOUR/Hero191-portrait.png",
   "skins": [
-   {
-    "id": 1281,
-    "name": "[b]Backup M..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/TANK/MINOTOUR/Hero191-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/TANK/MINOTOUR/BACKUP%20MINOTOUR.zip",
-    "miniPatch": 0
-   },
    {
     "id": 186,
     "name": "Sacred hamm..",
@@ -1490,13 +1357,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/87%20Baxia%20(1).png",
   "skins": [
    {
-    "id": 1051,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/raflinkk/SC/raw/main/87%20Baxia%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/BAXIA/BACKUP%20BAXIA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 190,
     "name": "Wild totem",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/Basic%20baxia.jpg",
@@ -1539,13 +1399,6 @@
   "category": "Tank",
   "img": "https://github.com/raflinkk/NEW_SKIN/raw/main/ATLAS/93%20Atlas%20(1).png",
   "skins": [
-   {
-    "id": 964,
-    "name": "[b]Backup A..",
-    "img": "https://github.com/raflinkk/NEW_SKIN/raw/main/ATLAS/93%20Atlas%20(1).png",
-    "downloadLink": "https://github.com/raflinkk/NEW_SKIN/raw/main/ATLAS/BACKUP%20ATLAS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 194,
     "name": "Reactor cor..",
@@ -1597,13 +1450,6 @@
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/LOLITA/20%20Lolita%20(1).png",
   "skins": [
    {
-    "id": 1023,
-    "name": "[b]Backup L..",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/LOLITA/20%20Lolita%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/LOLITA/BACKUP%20LOLITA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 198,
     "name": "Impish tric..",
     "img": "https://github.com/NewMoba2023/GBtank/raw/main/Lolita%20hallowen.png",
@@ -1639,13 +1485,6 @@
   "category": "Tank",
   "img": "https://github.com/raflinkk/SC/raw/main/41%20Gatotkaca%20(1).png",
   "skins": [
-   {
-    "id": 1097,
-    "name": "[b]Backup G..",
-    "img": "https://github.com/raflinkk/SC/raw/main/41%20Gatotkaca%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/GATOT%20KACA/BACKUP%20GATOTKACA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 201,
     "name": "Arhat king",
@@ -1697,13 +1536,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/111%20Edith%20(1).png",
   "skins": [
    {
-    "id": 1125,
-    "name": "[b]Backup E..",
-    "img": "https://github.com/raflinkk/SC/raw/main/111%20Edith%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/EDITH/BACKUP%20EDITH.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 205,
     "name": "Celestial s..",
     "img": "https://github.com/NewMoba2023/GBtank/raw/main/Basic%20skin%20edith.png",
@@ -1746,13 +1578,6 @@
   "category": "Tank",
   "img": "https://github.com/MametGaming/GB_TANK/raw/main/Tigreal%20elite%F0%9F%94%B8fallen%20guard.jpg",
   "skins": [
-   {
-    "id": 1497,
-    "name": "[b]Backup T..",
-    "img": "https://github.com/MametGaming/GB_TANK/raw/main/Tigreal%20elite%F0%9F%94%B8fallen%20guard.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/06/BACKUP-TIGREAL.zip",
-    "miniPatch": 0
-   },
    {
     "id": 209,
     "name": "Fallen guar..",
@@ -1818,13 +1643,6 @@
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/AKAI/9%20Akai%20(1).png",
   "skins": [
    {
-    "id": 1016,
-    "name": "[b]Backup A..",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/AKAI/9%20Akai%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/AKAI/BACKUP%20AKAI.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 215,
     "name": "Monk",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/Akai%20elite.jpg",
@@ -1889,13 +1707,6 @@
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/JOHNSON/IMG-20241105-WA0005.jpg",
   "skins": [
    {
-    "id": 1056,
-    "name": "[b]Backup J..",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/JOHNSON/IMG-20241105-WA0005.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2024/11/Backup-Johnson.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 223,
     "name": "Jeepney rac..",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/Johnson%20elite.jpg",
@@ -1953,13 +1764,6 @@
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/KUFRA/Hero%20kufra.jpg",
   "skins": [
    {
-    "id": 994,
-    "name": "[b]Backup K..",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/KUFRA/Hero%20kufra.jpg",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/KUFRA/BACKUP%20KHUFRA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 229,
     "name": "Dessert owl",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/Basic%20khufra.jpg",
@@ -2016,13 +1820,6 @@
   "category": "Tank",
   "img": "https://github.com/raflinkk/SC/raw/main/FRANCO/10%20Franco%20(1).png",
   "skins": [
-   {
-    "id": 1112,
-    "name": "[b]Backup F..",
-    "img": "https://github.com/raflinkk/SC/raw/main/FRANCO/10%20Franco%20(1).png",
-    "downloadLink": "https://github.com/raflinkk/DEFAULT-SKIN/raw/main/FRANCO/NEW%20BACKUP%20FRANCO.zip",
-    "miniPatch": 0
-   },
    {
     "id": 237,
     "name": "Apocalypse",
@@ -2102,13 +1899,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/BALERICK/backup%20balerik.png",
   "skins": [
    {
-    "id": 1176,
-    "name": "[b]BACKUP B..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/BALERICK/backup%20balerik.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/BALERICK/BACKUP%20BELERICK.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 245,
     "name": "The deep on..",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/Basic%20belerick.jpg",
@@ -2158,13 +1948,6 @@
   "category": "Tank",
   "img": "https://github.com/MametGaming/GB_TANK/raw/main/Hylos%20elite.jpg",
   "skins": [
-   {
-    "id": 1495,
-    "name": "[b]Backup H..",
-    "img": "https://github.com/MametGaming/GB_TANK/raw/main/Hylos%20elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/06/BACKUP-HYLOS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 249,
     "name": "Abyssal sha..",
@@ -2216,13 +1999,6 @@
   "img": "https://github.com/MametGaming/GB_TANK/raw/main/GLOO%20Basic%20skin.jpg",
   "skins": [
    {
-    "id": 1492,
-    "name": "[b]Backup G..",
-    "img": "https://github.com/MametGaming/GB_TANK/raw/main/GLOO%20Basic%20skin.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/06/BACKUP-GLOO.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 253,
     "name": "Verdant enc..",
     "img": "https://github.com/MametGaming/GB_TANK/raw/main/GLOO%20Basic%20skin.jpg",
@@ -2251,13 +2027,6 @@
   "category": "Mage",
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20cyclops.jpg",
   "skins": [
-   {
-    "id": 1406,
-    "name": "[b]Backup C..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20cyclops.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-CYCLOPS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 255,
     "name": "Exorcist",
@@ -2330,13 +2099,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/HARITS/73%20Harith%20(1).png",
   "skins": [
    {
-    "id": 1081,
-    "name": "[b]Backup H..",
-    "img": "https://github.com/raflinkk/SC/raw/main/HARITS/73%20Harith%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/HARITS/BACKUP%20HARITH.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 263,
     "name": "Stardust",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Harith%20elite.jpg",
@@ -2400,13 +2162,6 @@
   "category": "Mage",
   "img": "https://github.com/raflinkk/SC/raw/main/ESMERALDA/81%20Esmeralda%20(1).png",
   "skins": [
-   {
-    "id": 1113,
-    "name": "[b]Backup E..",
-    "img": "https://github.com/raflinkk/SC/raw/main/ESMERALDA/81%20Esmeralda%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/UPGRADE-SKIN-MAGE/raw/main/ESMERALDA/BACKUP%20ESMERALDA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 269,
     "name": "Ruddy dusk",
@@ -2472,13 +2227,6 @@
   "img": "https://github.com/NewMoba2023/GBmage/raw/main/Eudora%20christmas.png",
   "skins": [
    {
-    "id": 1408,
-    "name": "[b]Backup E..",
-    "img": "https://github.com/NewMoba2023/GBmage/raw/main/Eudora%20christmas.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-EUDORA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 277,
     "name": "Christmas c..",
     "img": "https://github.com/NewMoba2023/GBmage/raw/main/Eudora%20christmas.png",
@@ -2542,13 +2290,6 @@
   "category": "Mage",
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Lunox%20elite.jpg",
   "skins": [
-   {
-    "id": 1411,
-    "name": "[b]Backup L..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Lunox%20elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-LUNOX.zip",
-    "miniPatch": 0
-   },
    {
     "id": 283,
     "name": "Cosmic harm..",
@@ -2621,13 +2362,6 @@
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Pharsa%20elite.jpg",
   "skins": [
    {
-    "id": 1413,
-    "name": "[b]Backup P..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Pharsa%20elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-PHARSA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 290,
     "name": "Peapowls da..",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Pharsa%20elite.jpg",
@@ -2698,13 +2432,6 @@
   "category": "Mage",
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20skin%20odette.jpg",
   "skins": [
-   {
-    "id": 1417,
-    "name": "[b]Backup O..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20skin%20odette.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-ODETTE.zip",
-    "miniPatch": 0
-   },
    {
     "id": 297,
     "name": "Black swan",
@@ -2777,13 +2504,6 @@
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Backup%20harley.jpg",
   "skins": [
    {
-    "id": 792,
-    "name": "[b]Backup H..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Backup%20harley.jpg",
-    "downloadLink": "https://github.com/SourceBMT95/NEWMAGE/raw/main/BACKUP%20HARLEY.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 304,
     "name": "Referee",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Harley%20special.jpg",
@@ -2840,13 +2560,6 @@
   "category": "Mage",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/VALIR/Backup%20valir.png",
   "skins": [
-   {
-    "id": 1239,
-    "name": "[b]Backup V..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/VALIR/Backup%20valir.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/VALIR/BACKUP%20VALIR.zip",
-    "miniPatch": 0
-   },
    {
     "id": 310,
     "name": "Shikigami s..",
@@ -2983,13 +2696,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/IMAGE%20AURORA/36%20Aurora%20(1).png",
   "skins": [
    {
-    "id": 1126,
-    "name": "[b]Backup A..",
-    "img": "https://github.com/raflinkk/SC/raw/main/IMAGE%20AURORA/36%20Aurora%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/AURORA/BACKUP%20AURORA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 324,
     "name": "Foxy lady",
     "img": "https://github.com/NewMoba2023/GBmage/raw/main/Aurora%20lunar%20fest.png",
@@ -3039,13 +2745,6 @@
   "category": "Mage",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/CHANGE/backup%20change.png",
   "skins": [
-   {
-    "id": 1248,
-    "name": "[b]Backup C..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/CHANGE/backup%20change.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ASPIRANTS/CHANGE/BACKUP%20CHANGE.zip",
-    "miniPatch": 0
-   },
    {
     "id": 328,
     "name": "Crimson moo..",
@@ -3111,13 +2810,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/LUO%20YI/backup%20luo%20yi.png",
   "skins": [
    {
-    "id": 1231,
-    "name": "[b]Backup L..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/LUO%20YI/backup%20luo%20yi.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/LUO%20YI/BACKUP%20LUO%20YI.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 336,
     "name": "Yin-yang",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20luo%20yi.jpg",
@@ -3182,13 +2874,6 @@
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20cecilion.jpg",
   "skins": [
    {
-    "id": 1404,
-    "name": "[b]Backup c..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20cecilion.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-CECILION.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 342,
     "name": "Wisteria co..",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20cecilion.jpg",
@@ -3245,13 +2930,6 @@
   "category": "Mage",
   "img": "https://bmt95.store/wp-content/uploads/2025/01/images-2025-01-27T141125.414.jpeg",
   "skins": [
-   {
-    "id": 1138,
-    "name": "[b]Backup S..",
-    "img": "https://bmt95.store/wp-content/uploads/2025/01/images-2025-01-27T141125.414.jpeg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2025/01/BACKUP-SELENA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 347,
     "name": "Virus",
@@ -3331,13 +3009,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/ALICE/Backup%20alice.png",
   "skins": [
    {
-    "id": 1309,
-    "name": "[b]Backup A..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/ALICE/Backup%20alice.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MAGE/ALICE/BACKUP%20ALICE.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 355,
     "name": "Spirit wome..",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Alice%20elite.jpg",
@@ -3395,13 +3066,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/GORD/23%20Gord%20(1).png",
   "skins": [
    {
-    "id": 970,
-    "name": "[b]Backup G..",
-    "img": "https://github.com/raflinkk/SC/raw/main/GORD/23%20Gord%20(1).png",
-    "downloadLink": "https://github.com/raflinkk/NEW_SKIN/raw/main/GORD/BACKUP%20GORD.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 361,
     "name": "Christmas c..",
     "img": "https://github.com/NewMoba2023/GBmage/raw/main/Gord%20christmas.png",
@@ -3444,13 +3108,6 @@
   "category": "Mage",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/KADITA/Backup%20kadita.png",
   "skins": [
-   {
-    "id": 1214,
-    "name": "[b]Backup K..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/KADITA/Backup%20kadita.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/KADITA/BACKUP%20KADITA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 365,
     "name": "Atlantean p..",
@@ -3501,13 +3158,6 @@
   "category": "Mage",
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20skin%20lylia.jpg",
   "skins": [
-   {
-    "id": 1422,
-    "name": "[b]Backup L..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Basic%20skin%20lylia.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-LYLIA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 369,
     "name": "School Idol",
@@ -3573,15 +3223,8 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/VEXANA/Hero381-portrait.png",
   "skins": [
    {
-    "id": 1289,
-    "name": "[b]Backup V..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/VEXANA/Hero381-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MAGE/VEXANA/BACKUP%20VEXANA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1290,
-    "name": "[b]Backup V..",
+    "name": "Aspirant",
     "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/VEXANA/Vexana%20aspirant.png",
     "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MAGE/VEXANA/VEXANA%20ASPIRANT.zip",
     "miniPatch": 0
@@ -3644,13 +3287,6 @@
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/ZHACK/50%20Zhask%20(1).png",
   "skins": [
    {
-    "id": 1018,
-    "name": "[b]Backup Z..",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/ZHACK/50%20Zhask%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/ZHACK/BACKUP%20ZHASK.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 381,
     "name": "Bone flamen",
     "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Zhask%20epic.jpg",
@@ -3686,13 +3322,6 @@
   "category": "Mage",
   "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Kagura%20special%F0%9F%94%B8charry%20witch.jpg",
   "skins": [
-   {
-    "id": 1425,
-    "name": "[b]Backup K..",
-    "img": "https://github.com/MametGaming/GB_MAGE/raw/main/Kagura%20special%F0%9F%94%B8charry%20witch.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-KAGURA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 385,
     "name": "Cherry witc..",
@@ -3772,13 +3401,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/YVE/Hero1011-portrait.png",
   "skins": [
    {
-    "id": 1307,
-    "name": "[b]Backup Y..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/YVE/Hero1011-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MAGE/YVE/BACKUP%20YVE.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 391,
     "name": "Forest Hymn",
     "img": "https://github.com/BANGMAMET1995/MAGE_ABC/raw/main/Yve%20normal%20skin.png",
@@ -3807,13 +3429,6 @@
   "category": "Mage",
   "img": "https://github.com/NewMoba2023/GBmage/raw/main/Backup%20valentina.png",
   "skins": [
-   {
-    "id": 887,
-    "name": "[b]Backup V..",
-    "img": "https://github.com/NewMoba2023/GBmage/raw/main/Backup%20valentina.png",
-    "downloadLink": "https://github.com/Hiro161123/Mage/raw/main/BACKUP%20VALENTINA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 393,
     "name": "Twilight ch..",
@@ -3865,13 +3480,6 @@
   "img": "https://github.com/NewMoba2023/GBmage/raw/main/Backup%20xavier.png",
   "skins": [
    {
-    "id": 778,
-    "name": "[b]Backup X..",
-    "img": "https://github.com/NewMoba2023/GBmage/raw/main/Backup%20xavier.png",
-    "downloadLink": "https://github.com/SourceBMT95/NEWMAGE/raw/main/BACKUP%20XAVIER.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 397,
     "name": "Verdict of ..",
     "img": "https://github.com/NewMoba2023/GBmage/raw/main/Basic%20skin%20xavier.png",
@@ -3915,13 +3523,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/backup%20novaria.png",
   "skins": [
    {
-    "id": 1180,
-    "name": "[b]Backup N..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/backup%20novaria.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/BACKUP%20NOVARIA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 400,
     "name": "Star rebel",
     "img": "https://github.com/Hiro161123/Mage/raw/main/Novaria%20Basic.jpg",
@@ -3950,13 +3551,6 @@
   "category": "Marksman",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/backup%20miya.png",
   "skins": [
-   {
-    "id": 1178,
-    "name": "[b]BACKUP M..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/backup%20miya.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/BACKUP%20MIYA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 402,
     "name": "Burning Bow",
@@ -4064,13 +3658,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MARKSMAN/LAYLA/Hero181-portrait.png",
   "skins": [
    {
-    "id": 1287,
-    "name": "[b]Backup L..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MARKSMAN/LAYLA/Hero181-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MARKSMAN/LAYLA/BACKUP%20LAYLA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 413,
     "name": "Bunny Bebe",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Layla%20starlight.jpg",
@@ -4155,13 +3742,6 @@
   "category": "Marksman",
   "img": "https://github.com/NewMoba2023/GBmm/raw/main/Clint%20valentine.png",
   "skins": [
-   {
-    "id": 1472,
-    "name": "[b]Backup C..",
-    "img": "https://github.com/NewMoba2023/GBmm/raw/main/Clint%20valentine.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-CLINT.zip",
-    "miniPatch": 0
-   },
    {
     "id": 422,
     "name": "Guns And Ro..",
@@ -4248,13 +3828,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MARKSMAN/HANABI/Hero601-portrait.png",
   "skins": [
    {
-    "id": 1279,
-    "name": "[b]Backup H..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MARKSMAN/HANABI/Hero601-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MARKSMAN/HANABI/BACKUP%20HANABI.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 429,
     "name": "Resplendent..",
     "img": "https://github.com/NewMoba2023/GBmm/raw/main/Basic%20skin%20hanabi.png",
@@ -4340,13 +3913,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/MOSKOV/Hero311-portrait.png",
   "skins": [
    {
-    "id": 1275,
-    "name": "[b]Backup M..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/MOSKOV/Hero311-portrait.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/MOSKOV/BACKUP%20MOSKOV.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 437,
     "name": "Snake Eye",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Moskov%20starlight.jpg",
@@ -4425,13 +3991,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/LANCELOT/40%20Karrie%20(1).png",
   "skins": [
    {
-    "id": 953,
-    "name": "[b]Backup K..",
-    "img": "https://github.com/raflinkk/SC/raw/main/LANCELOT/40%20Karrie%20(1).png",
-    "downloadLink": "https://github.com/raflinkk/NEW_SKIN/raw/main/KARRIE/BACKUP%20KARRIE.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 448,
     "name": "Bladed Mant..",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Karrie%20elite.jpg",
@@ -4503,13 +4062,6 @@
   "img": "https://github.com/MametGaming/GB_MM/raw/main/Kimmy%20special.jpg",
   "skins": [
    {
-    "id": 1480,
-    "name": "[b]Backup K..",
-    "img": "https://github.com/MametGaming/GB_MM/raw/main/Kimmy%20special.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-KIMMY.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 458,
     "name": "Charge Lead..",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Kimmy%20special.jpg",
@@ -4573,13 +4125,6 @@
   "category": "Marksman",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/CLAUDE/Backup%20claude.png",
   "skins": [
-   {
-    "id": 1259,
-    "name": "[b]Backup C..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/CLAUDE/Backup%20claude.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/CLAUDE/BACKUP%20CLAUDE.zip",
-    "miniPatch": 0
-   },
    {
     "id": 472,
     "name": "Golden Bull..",
@@ -4666,13 +4211,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/WANWAN/wanwan.png",
   "skins": [
    {
-    "id": 1218,
-    "name": "[b]Backup W..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/WANWAN/wanwan.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/WANWAN/BACKUP%20WANWAN.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 481,
     "name": "Shoujo Comm..",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Wanwan%20elite.jpg",
@@ -4730,13 +4268,6 @@
   "img": "https://github.com/Nbs2023/NewMm/raw/main/Irithel%20starlight.png",
   "skins": [
    {
-    "id": 1478,
-    "name": "[b]Backup I..",
-    "img": "https://github.com/Nbs2023/NewMm/raw/main/Irithel%20starlight.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-IRITHEL.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 487,
     "name": "Nightarrow",
     "img": "https://github.com/Nbs2023/NewMm/raw/main/Irithel%20starlight.png",
@@ -4786,13 +4317,6 @@
   "category": "Marksman",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/LESLEY/backup%20Lesley%20new.png",
   "skins": [
-   {
-    "id": 1250,
-    "name": "[b]Backup L..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/LESLEY/backup%20Lesley%20new.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ASPIRANTS/LESLEY/BACKUP%20LESLEY.zip",
-    "miniPatch": 0
-   },
    {
     "id": 492,
     "name": "Royal Muske..",
@@ -4886,13 +4410,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/YSS/backup%20yss.png",
   "skins": [
    {
-    "id": 1233,
-    "name": "[b]Backup Y..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/YSS/backup%20yss.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/YSS/BACKUP%20YSS.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 502,
     "name": "Major Gener..",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20skin%20yss.jpg",
@@ -4949,13 +4466,6 @@
   "category": "Marksman",
   "img": "https://github.com/SourceBMT95/NEWMM/raw/main/Backup%20bruno.png",
   "skins": [
-   {
-    "id": 821,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/SourceBMT95/NEWMM/raw/main/Backup%20bruno.png",
-    "downloadLink": "https://github.com/SourceBMT95/NEWMM/raw/main/BACKUP%20BRUNO.zip",
-    "miniPatch": 0
-   },
    {
     "id": 510,
     "name": "Street Foot..",
@@ -5028,13 +4538,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MARKSMAN/BEATRIX/Hero1051-portrait.png",
   "skins": [
    {
-    "id": 1299,
-    "name": "[b]Backup B..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MARKSMAN/BEATRIX/Hero1051-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MARKSMAN/BEATRIX/BACKUP%20BEATRIX.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 518,
     "name": "X Factor",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Beatrix%20skin%F0%9F%94%B9Xfactor.jpg",
@@ -5099,13 +4602,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/POPOL/popolkupa.png",
   "skins": [
    {
-    "id": 1219,
-    "name": "[b]Backup P..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/POPOL/popolkupa.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/POPOL/BACKUP%20POPOL%20%20KUPA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 524,
     "name": "Hunting Pal..",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20popol.jpg",
@@ -5155,13 +4651,6 @@
   "category": "Marksman",
   "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20skin%20brody.jpg",
   "skins": [
-   {
-    "id": 1470,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20skin%20brody.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-BRODY.zip",
-    "miniPatch": 0
-   },
    {
     "id": 529,
     "name": "Nameless St..",
@@ -5220,13 +4709,6 @@
   "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20skin%20natan.jpg",
   "skins": [
    {
-    "id": 1485,
-    "name": "[b]Backup n..",
-    "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20skin%20natan.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-NATHAN.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 535,
     "name": "Time Wielde..",
     "img": "https://github.com/MametGaming/GB_MM/raw/main/Basic%20skin%20natan.jpg",
@@ -5284,13 +4766,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/Melissa%20backup.png",
   "skins": [
    {
-    "id": 1162,
-    "name": "[b]BACKUP M..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/Melissa%20backup.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/BACKUP%20MELISSA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 540,
     "name": "Twinge Meav..",
     "img": "https://github.com/NewMoba2023/GBmm/raw/main/Basic%20skin%20melissa.png",
@@ -5334,13 +4809,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/IXIA/Hero1211-portrait.png",
   "skins": [
    {
-    "id": 1267,
-    "name": "[b]Backup I..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/IXIA/Hero1211-portrait.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/IXIA/BACKUP%20IXIA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 544,
     "name": "Shifting Sa..",
     "img": "https://github.com/Nbs2023/NewMm/raw/main/Basic%20skin%20ixia.jpg",
@@ -5369,13 +4837,6 @@
   "category": "Support",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/NANA/Backup%20nana.png",
   "skins": [
-   {
-    "id": 1264,
-    "name": "[b]Backup N..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/NANA/Backup%20nana.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/NANA/BACKUP%20NANA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 546,
     "name": "Slumber Par..",
@@ -5433,13 +4894,6 @@
   "category": "Support",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/ANGELA/backup%20angela.png",
   "skins": [
-   {
-    "id": 1246,
-    "name": "[b]Backup A..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/ANGELA/backup%20angela.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ASPIRANTS/ANGELA/BACKUP%20ANGELA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 553,
     "name": "Shanghai Ma..",
@@ -5512,13 +4966,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/34%20Estes%20(1).png",
   "skins": [
    {
-    "id": 1071,
-    "name": "[b]Backup E..",
-    "img": "https://github.com/raflinkk/SC/raw/main/34%20Estes%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/ESTES/BACKUP%20ESTES.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 561,
     "name": "Galaxy Domi..",
     "img": "https://github.com/NewMoba2023/GBsuport/raw/main/Estes%20epic%F0%9F%94%B8galaxy%20(revamp).jpg",
@@ -5568,13 +5015,6 @@
   "category": "Support",
   "img": "https://github.com/raflinkk/SC/raw/main/RAFAELA/14%20Rafaela%20(1).png",
   "skins": [
-   {
-    "id": 1070,
-    "name": "[b]Backup R..",
-    "img": "https://github.com/raflinkk/SC/raw/main/RAFAELA/14%20Rafaela%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/RAFAELA/BACKUP%20RAFAELA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 566,
     "name": "Biomedic",
@@ -5633,13 +5073,6 @@
   "img": "https://github.com/MametGaming/GB_support/raw/main/Backup%20diggie.jpg",
   "skins": [
    {
-    "id": 873,
-    "name": "[b]Backup D..",
-    "img": "https://github.com/MametGaming/GB_support/raw/main/Backup%20diggie.jpg",
-    "downloadLink": "https://github.com/Nbs2023/SUPPORTEST/raw/main/BACKUP%20DIGGIE.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 572,
     "name": "Pigeoneer",
     "img": "https://github.com/MametGaming/GB_support/raw/main/Basic%20diggie.jpg",
@@ -5675,13 +5108,6 @@
   "category": "Support",
   "img": "https://github.com/MametGaming/GB_support/raw/main/Backup%20camila.jpg",
   "skins": [
-   {
-    "id": 872,
-    "name": "[b]Backup C..",
-    "img": "https://github.com/MametGaming/GB_support/raw/main/Backup%20camila.jpg",
-    "downloadLink": "https://github.com/BANGMAMET1995/SUPPORT_ABC/raw/main/BACKUP%20CARMILA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 576,
     "name": "Wisteria Co..",
@@ -5719,13 +5145,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/MATHILDA/102%20Mathilda%20(1).png",
   "skins": [
    {
-    "id": 1118,
-    "name": "[b]Backup M..",
-    "img": "https://github.com/raflinkk/SC/raw/main/MATHILDA/102%20Mathilda%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/MATHILDA/BACKUP%20MATHILDA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 579,
     "name": "Unrestraine..",
     "img": "https://github.com/MametGaming/GB_support/raw/main/Basic%20mathilda.jpg",
@@ -5762,13 +5181,6 @@
   "img": "https://github.com/NewMoba2023/GBsuport/raw/main/Backup%20faramis.png",
   "skins": [
    {
-    "id": 870,
-    "name": "[b]Backup F..",
-    "img": "https://github.com/NewMoba2023/GBsuport/raw/main/Backup%20faramis.png",
-    "downloadLink": "https://github.com/Nbs2023/NewSupport/raw/main/BACKUP%20FARAMIS.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 583,
     "name": "Royal Magus",
     "img": "https://github.com/NewMoba2023/GBsuport/raw/main/Faramis%20elite.jpg",
@@ -5804,13 +5216,6 @@
   "category": "Support",
   "img": "https://github.com/raflinkk/SC/raw/main/FLORYN/112%20Floryn%20(1).png",
   "skins": [
-   {
-    "id": 1119,
-    "name": "[b]Backup F..",
-    "img": "https://github.com/raflinkk/SC/raw/main/FLORYN/112%20Floryn%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/FLORYN/BACKUP%20FLORYN.zip",
-    "miniPatch": 0
-   },
    {
     "id": 587,
     "name": "Springtide",
@@ -5861,13 +5266,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ALDOUS/Hero641-portrait.png",
   "skins": [
-   {
-    "id": 1271,
-    "name": "[b]Backup A..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ALDOUS/Hero641-portrait.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ALDOUS/BACKUP%20ALDOUS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 596,
     "name": "Death",
@@ -5939,13 +5337,6 @@
   "category": "Fighter",
   "img": "https://github.com/bangmamet/new_i-moba/raw/main/Backup%20Zilong.png",
   "skins": [
-   {
-    "id": 741,
-    "name": "[b]Backup Z..",
-    "img": "https://github.com/bangmamet/new_i-moba/raw/main/Backup%20Zilong.png",
-    "downloadLink": "https://github.com/SourceBMT95/NEWFIGHTER/raw/main/BACKUP%20ZILONG.zip",
-    "miniPatch": 0
-   },
    {
     "id": 603,
     "name": "Blazing Lan..",
@@ -6032,13 +5423,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/129b8ca87cedecfdec11613f386d9d02.jpg",
   "skins": [
    {
-    "id": 1049,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/raflinkk/SC/raw/main/129b8ca87cedecfdec11613f386d9d02.jpg",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/BALMOND/BACKUP%20BALMOND.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 614,
     "name": "Ghoul s Fur..",
     "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Balmond%20elite%F0%9F%94%B8goul's%20fury.jpg",
@@ -6103,13 +5487,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ALPHA/backup%20alpha.png",
   "skins": [
    {
-    "id": 1160,
-    "name": "[b]BACKUP A..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ALPHA/backup%20alpha.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ALPHA/BACKUP%20ALPHA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 620,
     "name": "Onimusha",
     "img": "https://github.com/NewMoba2023/GBfighter/raw/main/Alpha%20epic.png",
@@ -6173,13 +5550,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/RUBY/backup%20ruby.png",
   "skins": [
-   {
-    "id": 1256,
-    "name": "[b]Backup R..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ASPIRANTS/RUBY/backup%20ruby.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ASPIRANTS/RUBY/BACKUP%20RUBY.zip",
-    "miniPatch": 0
-   },
    {
     "id": 626,
     "name": "Butterfly",
@@ -6252,13 +5622,6 @@
   "img": "https://github.com/raflinkk/Backup/raw/main/LAPU%20LAPU/37%20Lapu-lapu%20(1).png",
   "skins": [
    {
-    "id": 947,
-    "name": "[b]Backup L..",
-    "img": "https://github.com/raflinkk/Backup/raw/main/LAPU%20LAPU/37%20Lapu-lapu%20(1).png",
-    "downloadLink": "https://github.com/raflinkk/Backup/raw/main/LAPU%20LAPU/Backup%20Lapu%20Lapu.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 633,
     "name": "Ancestral B..",
     "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Basic%20skin%20lapu2.jpg",
@@ -6315,13 +5678,6 @@
   "category": "Fighter",
   "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Sun%20elite.jpg",
   "skins": [
-   {
-    "id": 1466,
-    "name": "[b]Backup s..",
-    "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Sun%20elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-SUN.zip",
-    "miniPatch": 0
-   },
    {
     "id": 639,
     "name": "Battle Budd..",
@@ -6443,13 +5799,6 @@
     "miniPatch": 0
    },
    {
-    "id": 1223,
-    "name": "Backup Silv..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/SILVANA/silvana.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/SILVANA/BACKUP%20SILVANA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1224,
     "name": "Silvana Fat..",
     "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/SILVANA/Silvana%20fatcat.png",
@@ -6464,13 +5813,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/JAWHEAD/Backup%20jawhead.png",
   "skins": [
-   {
-    "id": 1215,
-    "name": "[b]Backup J..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/JAWHEAD/Backup%20jawhead.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/JAWHEAD/BACKUP%20JAWHEAD.zip",
-    "miniPatch": 0
-   },
    {
     "id": 652,
     "name": "Foo Quarter..",
@@ -6536,13 +5878,6 @@
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/MARTIS/58%20Martis%20(1).png",
   "skins": [
    {
-    "id": 1017,
-    "name": "[b]Backup M..",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/MARTIS/58%20Martis%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/MARTIS/BACKUP%20MARTIS.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 659,
     "name": "Tyrant",
     "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Basic%20Martis.jpg",
@@ -6606,13 +5941,6 @@
   "category": "Fighter",
   "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Backup%20minshittar.jpg",
   "skins": [
-   {
-    "id": 754,
-    "name": "[b]Backup M..",
-    "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Backup%20minshittar.jpg",
-    "downloadLink": "https://github.com/Hiro161123/Fighter/raw/main/BACKUP%20MINSITTAR.zip",
-    "miniPatch": 0
-   },
    {
     "id": 665,
     "name": "King Of War",
@@ -6700,13 +6028,6 @@
   "img": "https://github.com/NewMoba2023/GBtank/raw/main/Backup%20fredin.png",
   "skins": [
    {
-    "id": 747,
-    "name": "[b]Backup F..",
-    "img": "https://github.com/NewMoba2023/GBtank/raw/main/Backup%20fredin.png",
-    "downloadLink": "https://github.com/SourceBMT95/NEWTANK/raw/main/BACKUP%20FREDRINN.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 674,
     "name": "Regal Reneg..",
     "img": "https://github.com/NewMoba2023/GBtank/raw/main/Basic%20skin%20fredin.png",
@@ -6749,13 +6070,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/XBROG/IMG-20250221-WA0021.jpg",
   "skins": [
-   {
-    "id": 1154,
-    "name": "[b]Backup X..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/XBROG/IMG-20250221-WA0021.jpg",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/XBROG/BACKUP%20XBORG.zip",
-    "miniPatch": 0
-   },
    {
     "id": 678,
     "name": "Motodrifter",
@@ -6806,13 +6120,6 @@
   "category": "Fighter",
   "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Backup%20bane.jpg",
   "skins": [
-   {
-    "id": 743,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Backup%20bane.jpg",
-    "downloadLink": "https://github.com/SourceBMT95/NEWFIGHTER/raw/main/BACKUP%20BANE.zip",
-    "miniPatch": 0
-   },
    {
     "id": 682,
     "name": "Deep Sea Mo..",
@@ -6870,13 +6177,6 @@
   "category": "Fighter",
   "img": "https://github.com/raflinkk/SC/raw/main/99%20Barats%20(1).png",
   "skins": [
-   {
-    "id": 1072,
-    "name": "[b]Backup B..",
-    "img": "https://github.com/raflinkk/SC/raw/main/99%20Barats%20(1).png",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/BARATS/BACKUP%20BARATS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 687,
     "name": "Armored Liz..",
@@ -6964,13 +6264,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/KHALEED/backup%20khaleed.png",
   "skins": [
    {
-    "id": 1156,
-    "name": "[b]Backup K..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/KHALEED/backup%20khaleed.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/KHALEED/BACKUP%20KHALEED.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 695,
     "name": "Om Khaled",
     "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Basic%20khaled.jpg",
@@ -7006,13 +6299,6 @@
   "category": "Fighter",
   "img": "https://github.com/Mornwish/GAMBAR/raw/main/AULUS/Aulus.png",
   "skins": [
-   {
-    "id": 1002,
-    "name": "[b]Backup",
-    "img": "https://github.com/Mornwish/GAMBAR/raw/main/AULUS/Aulus.png",
-    "downloadLink": "https://github.com/raflinkk/NEW_SKIN/raw/main/AULUS/BACKUP%20AULUS.zip",
-    "miniPatch": 0
-   },
    {
     "id": 698,
     "name": "Berseker",
@@ -7050,13 +6336,6 @@
   "img": "https://github.com/NewMoba2023/GBass/raw/main/Basic%20skin%20arlot.jpg",
   "skins": [
    {
-    "id": 1452,
-    "name": "[b]Backup A..",
-    "img": "https://github.com/NewMoba2023/GBass/raw/main/Basic%20skin%20arlot.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-ARLOTT.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 701,
     "name": "Wandering S..",
     "img": "https://github.com/NewMoba2023/GBass/raw/main/Basic%20skin%20arlot.jpg",
@@ -7085,13 +6364,6 @@
   "category": "Fighter",
   "img": "https://github.com/NewMoba2023/GBfighter/raw/main/Basic%20skin%20julian.png",
   "skins": [
-   {
-    "id": 1459,
-    "name": "[b]Backup J..",
-    "img": "https://github.com/NewMoba2023/GBfighter/raw/main/Basic%20skin%20julian.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-JULIAN.zip",
-    "miniPatch": 0
-   },
    {
     "id": 703,
     "name": "Silent Edge",
@@ -7143,13 +6415,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/CICI/Hero1231-portrait.png",
   "skins": [
    {
-    "id": 1291,
-    "name": "[b]Backup C..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/CICI/Hero1231-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/FIGHTER/CICI/BACKUP%20CICI.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 707,
     "name": "Whimsical C..",
     "img": "https://github.com/Hiro161123/Fighter/raw/main/Basic%20skin%20cici.png",
@@ -7178,13 +6443,6 @@
   "category": "Fighter",
   "img": "https://github.com/raflinkk/SC/raw/main/ce9a78603614f8fd4eb0b3bf6c8d942e.jpg",
   "skins": [
-   {
-    "id": 1091,
-    "name": "[b]Backup T..",
-    "img": "https://github.com/raflinkk/SC/raw/main/ce9a78603614f8fd4eb0b3bf6c8d942e.jpg",
-    "downloadLink": "https://github.com/Mornwish/Default/raw/main/TERIZLA/BACKUP%20TERIZLA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 716,
     "name": "Abyss Guard",
@@ -7228,13 +6486,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/THAMUZ/Hero721-portrait.png",
   "skins": [
-   {
-    "id": 1283,
-    "name": "[b]Backup T..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/THAMUZ/Hero721-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/FIGHTER/THAMUZ/BACKUP%20THAMUZ.zip",
-    "miniPatch": 0
-   },
    {
     "id": 722,
     "name": "Lord Of Wra..",
@@ -7286,13 +6537,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/YIN/Hero1131-portrait.png",
   "skins": [
    {
-    "id": 1297,
-    "name": "[b]Backup Y..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/FIGHTER/YIN/Hero1131-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/FIGHTER/YIN/BACKUP%20YIN.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 727,
     "name": "Fists OfVal..",
     "img": "https://github.com/NewMoba2023/GBfighter/raw/main/Basic%20skin%20yin.png",
@@ -7343,13 +6587,6 @@
   "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Backup%20masha.jpg",
   "skins": [
    {
-    "id": 745,
-    "name": "[b]Backup M..",
-    "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Backup%20masha.jpg",
-    "downloadLink": "https://github.com/Hiro161123/Fighter/raw/main/BACKUP%20MASHA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 733,
     "name": "Winter Guar..",
     "img": "https://github.com/NewMoba2023/GBfighter/raw/main/Basic%20skin%20masha.png",
@@ -7399,13 +6636,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ALUCARD/backu%20alucard.png",
   "skins": [
-   {
-    "id": 1227,
-    "name": "[b]BACKUP A..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/ALUCARD/backu%20alucard.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/ALUCARD/BACKUP%20ALUCARD.zip",
-    "miniPatch": 0
-   },
    {
     "id": 762,
     "name": "Lone hero",
@@ -7477,13 +6707,6 @@
   "category": "Fighter",
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/CHOU/Backup%20Chou.png",
   "skins": [
-   {
-    "id": 1240,
-    "name": "[b]Backup C..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/CHOU/Backup%20Chou.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/CHOU/BACKUP%20CHOU.zip",
-    "miniPatch": 0
-   },
    {
     "id": 795,
     "name": "Dragon Boy",
@@ -7584,13 +6807,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/YU%20ZONG/yu%20Zong%20Default.jpg",
   "skins": [
    {
-    "id": 929,
-    "name": "[b]Backup Y..",
-    "img": "https://github.com/raflinkk/SC/raw/main/YU%20ZONG/yu%20Zong%20Default.jpg",
-    "downloadLink": "https://github.com/raflinkk/DEFAULT-SKIN/raw/main/YU%20ZONG/BACKUP%20YU%20ZHONG.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 813,
     "name": "Emerald Dra..",
     "img": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Basic%20yu%20zhong.jpg",
@@ -7647,13 +6863,6 @@
   "category": "Assassin",
   "img": "https://github.com/Rafazam97/GAMBAR-EMOTE/raw/main/IMG_20240625_184751.jpg",
   "skins": [
-   {
-    "id": 1443,
-    "name": "[b]Backup L..",
-    "img": "https://github.com/Rafazam97/GAMBAR-EMOTE/raw/main/IMG_20240625_184751.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-LING.zip",
-    "miniPatch": 0
-   },
    {
     "id": 894,
     "name": "Cosmo Guard",
@@ -7719,13 +6928,6 @@
   "img": "https://github.com/raflinkk/SC/raw/main/GORD/124%20Chip%20(1).png",
   "skins": [
    {
-    "id": 973,
-    "name": "[b]Backup C..",
-    "img": "https://github.com/raflinkk/SC/raw/main/GORD/124%20Chip%20(1).png",
-    "downloadLink": "https://github.com/raflinkk/NEW_SKIN/raw/main/CHIP/BACKUP%20CHIP.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 974,
     "name": "Badlands Hi..",
     "img": "https://github.com/raflinkk/NEW_SKIN/raw/main/CHIP/Chip%20elite.png",
@@ -7740,13 +6942,6 @@
   "category": "Marksman",
   "img": "https://github.com/raflinkk/SC/raw/main/GRANGER/Granger%20Elite.jpg",
   "skins": [
-   {
-    "id": 1474,
-    "name": "[b]Backup G..",
-    "img": "https://github.com/raflinkk/SC/raw/main/GRANGER/Granger%20Elite.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-GRANGER.zip",
-    "miniPatch": 0
-   },
    {
     "id": 1060,
     "name": "Doomsday Te..",
@@ -7833,13 +7028,6 @@
   "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/ZUXHIN/Hero1251-portrait.png",
   "skins": [
    {
-    "id": 1293,
-    "name": "[b]Backup Z..",
-    "img": "https://raw.githubusercontent.com/Nbs2023/DATA2025/refs/heads/main/MAGE/ZUXHIN/Hero1251-portrait.png",
-    "downloadLink": "https://github.com/Nbs2023/DATA2025/raw/refs/heads/main/MAGE/ZUXHIN/BACKUP%20ZHUXIN.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1086,
     "name": "Emberwisp M..",
     "img": "https://github.com/raflinkk/SC/raw/main/Zhuxin%20starlight.png",
@@ -7862,13 +7050,6 @@
   "img": "https://bmt95.store/wp-content/uploads/2025/04/backup-lukas.png",
   "skins": [
    {
-    "id": 1185,
-    "name": "[b]Backup L..",
-    "img": "https://bmt95.store/wp-content/uploads/2025/04/backup-lukas.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2025/04/BACKUP-LUKAS.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1105,
     "name": "Basic",
     "img": "https://github.com/raflinkk/SC/raw/main/LUKAS/Basic%20skin%20lukas.png",
@@ -7890,13 +7071,6 @@
   "category": "Fighter",
   "img": "https://bmt95.store/wp-content/uploads/2025/04/backup-suyou.png",
   "skins": [
-   {
-    "id": 1187,
-    "name": "[b]Backup S..",
-    "img": "https://bmt95.store/wp-content/uploads/2025/04/backup-suyou.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2025/04/BACKUP-SUYOU.zip",
-    "miniPatch": 0
-   },
    {
     "id": 1110,
     "name": "Venerated V..",
@@ -7991,13 +7165,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/HANZO/Backup%20hanzo.png",
   "skins": [
    {
-    "id": 1151,
-    "name": "[b]BACKUP H..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/HANZO/Backup%20hanzo.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/HANZO/BACKUP%20HANZO.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1152,
     "name": "Undead king",
     "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/HANZO/Hanzo%20elite.png",
@@ -8034,13 +7201,6 @@
   "img": "https://bmt95.store/wp-content/uploads/2025/04/backup-kalea.png",
   "skins": [
    {
-    "id": 1183,
-    "name": "[b]Backup K..",
-    "img": "https://bmt95.store/wp-content/uploads/2025/04/backup-kalea.png",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2025/04/BACKUP-KALEA.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1204,
     "name": "Sakura",
     "img": "https://bmt95.store/wp-content/uploads/2025/04/Kalea-sakura.png",
@@ -8063,13 +7223,6 @@
   "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/PHOVEUS/Backup%20phoveus.png",
   "skins": [
    {
-    "id": 1212,
-    "name": "[b]Backup P..",
-    "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/PHOVEUS/Backup%20phoveus.png",
-    "downloadLink": "https://github.com/raflinkk/DYRROTH/raw/refs/heads/main/PHOVEUS/BACKUP%20PHOVEUS.zip",
-    "miniPatch": 0
-   },
-   {
     "id": 1213,
     "name": "Starlight",
     "img": "https://raw.githubusercontent.com/raflinkk/DYRROTH/refs/heads/main/PHOVEUS/Starlight.png",
@@ -8084,13 +7237,6 @@
   "category": "Marksman",
   "img": "https://bmt95.store/wp-content/uploads/2026/11/obsidia-aspirants.jpg",
   "skins": [
-   {
-    "id": 1487,
-    "name": "[b]Backup O..",
-    "img": "https://bmt95.store/wp-content/uploads/2026/11/obsidia-aspirants.jpg",
-    "downloadLink": "https://bmt95.store/wp-content/uploads/2026/05/BACKUP-OBSIDIA.zip",
-    "miniPatch": 0
-   },
    {
     "id": 1488,
     "name": "Magitech Wr..",
