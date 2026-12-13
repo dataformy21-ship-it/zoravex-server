@@ -10,10 +10,11 @@
 4. Deploy ပြီးရင် link ရမယ် — ဥပမာ `https://zoravex-server.onrender.com`
    - Admin Panel: `https://zoravex-server.onrender.com/admin`
    - API: `/api/heroes`, `/api/config`, `/api/custom`, `/api/effects/recall`, `/api/upgrade`, `/health`
+   - Analytics: App က `POST /api/ping` (anonymous deviceId) နဲ့ `POST /api/download-track` ပို့တယ်၊ `data/analytics.json` မှာ သိမ်းတယ် (GitHub Sync ဖွင့်ထားရင် ၅ မိနစ်တစ်ခါ sync မယ်)
 5. Render link ကို Muse ကို ပို့ပေးပါ — App က ဒီ server ကနေ data ယူအောင် ပြင်ပေးမယ်။
 
 ## Admin Panel မှာ လုပ်လို့ရတာ
-- Dashboard — Hero/Skin အရေအတွက်
+- Dashboard — Hero/Skin အရေအတွက်၊ **User အရေအတွက်** (စုစုပေါင်း / ဒီနေ့ / အခု Online)၊ Skin Download အရေအတွက် (စုစုပေါင်း / ဒီနေ့)
 - Heroes / Skins — ထည့်၊ ပြင် (ပုံ URL + download zip link)၊ ဖျက်၊ ရှာ
 - Categories / Effects — Recall, Painted, Spawn, Eliminated, Emote, Trail, Upgrade item တွေ ထည့်/ပြင်/ဖျက်
 - Custom — category ထည့်/ဖျက်
