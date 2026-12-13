@@ -39,7 +39,7 @@ const GH_FILE = path.join(DATA_DIR, 'github-sync.json');
 let ghConfig = {};
 try { ghConfig = JSON.parse(fs.readFileSync(GH_FILE, 'utf8')); } catch (e) { ghConfig = {}; }
 function ghToken() { return process.env.GITHUB_TOKEN || ghConfig.token || ''; }
-function ghRepo() { return process.env.GITHUB_REPO || ghConfig.repo || ''; }
+function ghRepo() { return process.env.GITHUB_REPO || ghConfig.repo || 'dataformy21-ship-it/zoravex-server'; }
 function save(key) {
   const file = path.join(DATA_DIR, FILES[key]);
   const tmp = file + '.tmp';
