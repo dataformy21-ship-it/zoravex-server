@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="my"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZORAVEX Admin</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:#fff;min-height:100vh;background:linear-gradient(160deg,#0b1026,#1b1035 55%,#2a0f2e)}
+.wrap{max-width:980px;margin:auto;padding:16px}
+.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px;margin:12px 0}
+h1{letter-spacing:3px;margin:8px 0}button{background:#fff;color:#14102e;border:0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
+button.ghost{background:rgba(255,255,255,.12);color:#fff}button.danger{background:#e11d48;color:#fff}
+input,select,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);color:#fff;margin:4px 0 10px}
+label{font-size:13px;opacity:.85}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tabs button{opacity:.7}.tabs button.on{opacity:1;background:#22d3ee}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px}
+.card img{width:100%;height:130px;object-fit:cover;object-position:top;border-radius:10px;background:#222}
+.stat{font-size:28px;font-weight:800}.muted{opacity:.75;font-size:13px}dialog{border:0;border-radius:18px;background:#1c1738;color:#fff;width:min(520px,92vw)}
+</style></head><body><div class="wrap">
+<h1>ZORAVEX <span style="color:#22d3ee">ADMIN</span></h1>
+<div id="login" class="glass" style="display:none"><h3>Admin Login</h3>
+<label>Password</label><input id="pw" type="password" placeholder="ADMIN_PASSWORD">
+<button onclick="login()">Login</button><p id="lerr" class="muted"></p></div>
+<div id="app" style="display:none">
+<div class="glass"><div class="row" id="stats"></div>
+<p class="muted" id="syncnote"></p>
+<div class="row"><button class="ghost" onclick="location.href='/admin/api/export'">⬇ Backup Export</button>
+<label class="ghost" style="padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.12);cursor:pointer">⬆ Import<input id="imp" type="file" accept=".json" style="display:none" onchange="importFile(this)"></label>
+<button class="ghost" onclick="logout()">Logout</button></div></div>
+<div class="row tabs" id="tabs"></div>
+<div id="pane"></div></div></div>
+<dialog id="dlg"><form method="dialog" id="dlgform"></form></dialog>
+<script>
+let tab='heroes',heroes=[],cats={},custom=[],config={},catType='recall',selHero=null;
+const $=id=>document.getElementById(id);
+async function api(u,m='GET',b){const r=await fetch(u,{method:m,headers:{'Content-Type':'application/json'},body:b?JSON.stringify(b):undefined});if(!r.ok)throw new Error((await r.json().catch(()=>({}))).error||r.status);return r.json()}
+async function login(){try{await api('/admin/login','POST',{password:$('pw').value});init()}catch(e){$('lerr').textContent='Password မှားနေတယ်'}}
+async function logout(){await api('/admin/logout','POST',{});location.reload()}
+async function init(){try{const me=await api('/admin/me');$('login').style.display='none';$('app').style.display='block';
+$('syncnote').textContent=me.githubSync?'GitHub sync ON — ပြင်တာတွေ repo ထဲ auto save မယ်':'⚠ GitHub sync OFF — Render restart ရင် ပြင်ထားတာ ပျောက်နိုင်တယ်။ Backup Export ပုံမှန်လုပ်ပါ / GITHUB_TOKEN+GITHUB_REPO ထည့်ပါ။';
+await load()}catch(e){$('login').style.display='block'}}
+async function load(){const s=await api('/admin/api/stats');
+$('stats').innerHTML=[['Heroes',s.heroes],['Skins',s.skins],['Custom',s.customSkins],['Effects',Object.values(s.categories).reduce((a,b)=>a+b,0)]].map(x=>`<div style="flex:1;min-width:110px"><div class="stat">${x[1]}</div><div class="muted">${x[0]}</div></div>`).join('');
+heroes=await api('/admin/api/data/heroes');cats=await api('/admin/api/data/categories');custom=await api('/admin/api/data/custom');config=await api('/admin/api/data/config');
+renderTabs();render()}
+function renderTabs(){$('tabs').innerHTML=[['heroes','Heroes / Skins'],['cats','Categories / Effects'],['custom','Custom'],['config','App Config']].map(t=>`<button class="${tab===t[0]?'on':''}" onclick="tab='${t[0]}';renderTabs();render()">${t[1]}</button>`).join('')}
+function esc(s){return String(s??'').replace(/"/g,'&quot;')}
+function render(){const p=$('pane');
+if(tab==='heroes'){p.innerHTML=`<div class="glass"><div class="row"><input id="q" placeholder="Hero ရှာ..." oninput="renderHeroes()" style="flex:1"><button onclick="heroForm()">+ Hero</button></div><div id="hlist" class="grid"></div></div><div id="skins"></div>`;renderHeroes();if(selHero)renderSkins()}
+else if(tab==='cats'){p.innerHTML=`<div class="glass"><div class="row"><select id="ct" onchange="catType=this.value;renderCats()" style="flex:1">${Object.keys(cats).map(k=>`<option ${k===catType?'selected':''}>${k}</option>`).join('')}</select><button onclick="itemForm()">+ Item</button></div><input id="q" placeholder="ရှာ..." oninput="renderCats()"><div id="clist" class="grid"></div></div>`;renderCats()}
+else if(tab==='custom'){p.innerHTML=`<div class="glass"><div class="row"><h3 style="flex:1">Custom Categories (${custom.length})</h3><button onclick="customForm()">+ Category</button></div><div class="grid">${custom.map(c=>`<div class="card"><img src="${esc(c.banner)}"><b>${esc(c.name)}</b><div class="muted">${c.skins.length} skins</div><button class="danger" onclick="delCustom('${esc(c.name)}')">Delete</button></div>`).join('')}</div></div>`}
+else{p.innerHTML=`<div class="glass"><h3>App Config</h3>
+<label><input type="checkbox" id="annOn" style="width:auto" ${config.announcement?.enabled?'checked':''}> Announcement ဖွင့်</label>
+<input id="annT" placeholder="Title" value="${esc(config.announcement?.title)}"><textarea id="annM" placeholder="Message">${esc(config.announcement?.message)}</textarea>
+<label><input type="checkbox" id="mntOn" style="width:auto" ${config.maintenance?.enabled?'checked':''}> Maintenance (App ပိတ်)</label>
+<textarea id="mntM">${esc(config.maintenance?.message)}</textarea>
+<label><input type="checkbox" id="updOn" style="width:auto" ${config.update?.enabled?'checked':''}> Update အသိပေး</label>
+<input id="updV" placeholder="Latest version" value="${esc(config.update?.latestVersion)}"><input id="updU" placeholder="Download URL" value="${esc(config.update?.downloadUrl)}">
+<label>Telegram</label><input id="cTg" value="${esc(config.contact?.telegram)}"><label>Email</label><input id="cEm" value="${esc(config.contact?.email)}"><label>Channel</label><input id="cCh" value="${esc(config.contact?.channel)}">
+<label>Featured Hero</label><input id="fH" value="${esc(config.featured?.heroName)}"><label>Featured Skin</label><input id="fS" value="${esc(config.featured?.skinName)}"><label>Featured Img URL</label><input id="fI" value="${esc(config.featured?.img)}">
+<button onclick="saveConfig()">Save Config</button> <span id="cfgok" class="muted"></span></div>`}}
+function renderHeroes(){const q=($('q')?.value||'').toLowerCase();
+$('hlist').innerHTML=heroes.filter(h=>h.name.toLowerCase().includes(q)).map(h=>`<div class="card"><img src="${esc(h.img)}"><b>${esc(h.name)}</b><div class="muted">${esc(h.role)} · ${h.skins.length} skins</div><div class="row"><button class="ghost" onclick="selHero='${esc(h.name)}';renderSkins()">Skins</button><button class="ghost" onclick="heroForm('${esc(h.name)}')">Edit</button><button class="danger" onclick="delHero('${esc(h.name)}')">✕</button></div></div>`).join('')}
+function renderSkins(){const h=heroes.find(x=>x.name===selHero);if(!h)return;
+$('skins').innerHTML=`<div class="glass"><div class="row"><h3 style="flex:1">${esc(h.name)} Skins (${h.skins.length})</h3><button onclick="skinForm()">+ Skin</button></div><div class="grid">${h.skins.map(s=>`<div class="card"><img src="${esc(s.img)}"><b>${esc(s.name)}</b><div class="row"><button class="ghost" onclick="skinForm(${s.id})">Edit</button><button class="danger" onclick="delSkin(${s.id})">✕</button></div></div>`).join('')}</div></div>`;
+$('skins').scrollIntoView({behavior:'smooth'})}
+function renderCats(){const q=($('q')?.value||'').toLowerCase();
+$('clist').innerHTML=(cats[catType]||[]).filter(i=>i.name.toLowerCase().includes(q)).map(i=>`<div class="card"><img src="${esc(i.img)}"><b>${esc(i.name)}</b><div class="row"><button class="ghost" onclick="itemForm(${i.id})">Edit</button><button class="danger" onclick="delItem(${i.id})">✕</button></div></div>`).join('')}
+function form(title,fields,onSave){const d=$('dlg');$('dlgform').innerHTML=`<h3>${title}</h3>`+fields.map(f=>`<label>${f[1]}</label><input name="${f[0]}" value="${esc(f[2]||'')}">`).join('')+`<div class="row"><button type="button" onclick="saveDlg()">Save</button><button class="ghost" value="cancel">Cancel</button></div>`;
+window._onSave=onSave;d.showModal()}
+async function saveDlg(){const o={};new FormData($('dlgform')).forEach((v,k)=>o[k]=v);$('dlg').close();await window._onSave(o);await load()}
+function heroForm(name){const h=heroes.find(x=>x.name===name)||{};
+form(name?'Edit Hero':'Add Hero',[['name','Name',h.name],['role','Role (Fighter/Mage/...)',h.role],['img','Image URL',h.img]],async o=>{name?await api('/admin/api/heroes/'+encodeURIComponent(name),'PUT',o):await api('/admin/api/heroes','POST',o)})}
+function skinForm(id){const h=heroes.find(x=>x.name===selHero);const s=h.skins.find(x=>x.id===id)||{};
+form(id?'Edit Skin':'Add Skin',[['name','Skin Name',s.name],['img','Image URL',s.img],['downloadLink','Download Zip URL',s.downloadLink]],async o=>{id?await api(`/admin/api/heroes/${encodeURIComponent(selHero)}/skins/${id}`,'PUT',o):await api(`/admin/api/heroes/${encodeURIComponent(selHero)}/skins`,'POST',o)})}
+function itemForm(id){const s=(cats[catType]||[]).find(x=>x.id===id)||{};
+form(id?'Edit Item':'Add Item',[['name','Name',s.name],['img','Image URL',s.img],['downloadLink','Download Zip URL',s.downloadLink]],async o=>{id?await api(`/admin/api/categories/${catType}/${id}`,'PUT',o):await api(`/admin/api/categories/${catType}`,'POST',o)})}
+function customForm(){form('Add Custom Category',[['name','Name',''],['banner','Banner URL','']],async o=>api('/admin/api/custom','POST',o))}
+async function delHero(n){if(confirm(n+' ဖျက်မလား?')){await api('/admin/api/heroes/'+encodeURIComponent(n),'DELETE');selHero=null;load()}}
+async function delSkin(id){if(confirm('Skin ဖျက်မလား?')){await api(`/admin/api/heroes/${encodeURIComponent(selHero)}/skins/${id}`,'DELETE');load()}}
+async function delItem(id){if(confirm('ဖျက်မလား?')){await api(`/admin/api/categories/${catType}/${id}`,'DELETE');load()}}
+async function delCustom(n){if(confirm(n+' ဖျက်မလား?')){await api('/admin/api/custom/'+encodeURIComponent(n),'DELETE');load()}}
+async function saveConfig(){config={announcement:{enabled:$('annOn').checked,title:$('annT').value,message:$('annM').value},
+maintenance:{enabled:$('mntOn').checked,message:$('mntM').value},
+update:{enabled:$('updOn').checked,latestVersion:$('updV').value,downloadUrl:$('updU').value,message:'Version အသစ်ရှိပါတယ်'},
+contact:{telegram:$('cTg').value,email:$('cEm').value,channel:$('cCh').value},
+featured:{heroName:$('fH').value,skinName:$('fS').value,img:$('fI').value}};
+await api('/admin/api/config','PUT',config);$('cfgok').textContent='✓ Saved'}
+async function importFile(el){const f=el.files[0];if(!f)return;const j=JSON.parse(await f.text());await api('/admin/api/import','POST',j);alert('Import ပြီးပြီ');load()}
+init();
+</script></body></html>
