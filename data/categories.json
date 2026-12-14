@@ -7509,6 +7509,14 @@
    "img": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/map/map_halloween_preview.jpg",
    "downloadLink": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/map/ZORAVEX-Halloween-Map-Smooth.zip",
    "miniPatch": 0
+  },
+  {
+   "id": 2,
+   "name": "Halloween Map (HD)",
+   "category": "Map",
+   "img": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/map/map_halloween_preview.jpg",
+   "downloadLink": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/map/ZORAVEX-Halloween-Map-HD.zip",
+   "miniPatch": 0
   }
  ]
 }
