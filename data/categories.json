@@ -7500,5 +7500,15 @@
    "downloadLink": "https://github.com/SENSEIID/MAGE/raw/main/HARITS/Harits%20HxH%20Replace%20Christmas.zip",
    "miniPatch": 0
   }
+ ],
+ "map": [
+  {
+   "id": 1,
+   "name": "Halloween Map (Smooth)",
+   "category": "Map",
+   "img": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/map/map_halloween_preview.jpg",
+   "downloadLink": "https://github.com/dataformy21-ship-it/zoravex-server/raw/main/assets/map/ZORAVEX-Halloween-Map-Smooth.zip",
+   "miniPatch": 0
+  }
  ]
 }
